@@ -1,0 +1,850 @@
+<html class="light"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Metropolis:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          primary: "#E91E63", // Deep Pink / Rose
+          secondary: "#FCE4EC", // Soft Pastel Pink
+          accent: "#C2185B", // Bold Magenta
+          "background-light": "#FFF5F8", // Very Light Pink
+          "background-dark": "#4A0E1C" // Deep Rose Dark Mode
+        },
+        fontFamily: {
+          display: "Metropolis"
+        },
+        borderRadius: {
+          DEFAULT: "0.25rem",
+          lg: "0.5rem",
+          xl: "0.75rem",
+          full: "9999px"
+        }
+      }
+    }
+  };
+</script>
+<style type="text/tailwindcss">
+    body {
+      font-family: 'Metropolis', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    :root {
+      --primary-pink: #E91E63;
+      --soft-pink: #FCE4EC;
+      --magenta: #D81B60;
+    }
+</style>
+</head>
+<body class="bg-background-light text-rose-900 antialiased font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<header class="flex items-center justify-between border-b border-rose-100 px-6 py-4 md:px-20 lg:px-40 sticky top-0 bg-background-light/80 backdrop-blur-md z-50">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="water_drop">water_drop</span>
+<h2 class="text-rose-900 text-xl font-bold tracking-tight uppercase">LunaCycle</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-10 items-center">
+<nav class="flex items-center gap-8">
+<a class="text-rose-700 hover:text-primary text-sm font-semibold transition-colors" href="#">Features</a>
+<a class="text-rose-700 hover:text-primary text-sm font-semibold transition-colors" href="#">Remedy Hub</a>
+<a class="text-rose-700 hover:text-primary text-sm font-semibold transition-colors" href="#">Science</a>
+</nav>
+<div class="flex gap-3">
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-full h-10 px-5 bg-primary text-white text-sm font-bold transition-transform hover:scale-105 active:scale-95 shadow-md shadow-primary/20">
+            Sign Up
+          </button>
+<button class="flex min-w-[100px] cursor-pointer items-center justify-center rounded-full h-10 px-5 bg-rose-100 text-rose-900 text-sm font-bold transition-colors hover:bg-rose-200">
+            Log In
+          </button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<section class="max-w-[1280px] mx-auto px-6 py-12 md:py-24 @container">
+<div class="flex flex-col gap-10 @[864px]:flex-row items-center">
+<div class="flex flex-col gap-8 @[864px]:w-1/2">
+<div class="flex flex-col gap-4">
+<span class="text-primary font-bold tracking-widest text-xs uppercase bg-primary/10 w-fit px-4 py-1.5 rounded-full">Holistic Wellness</span>
+<h1 class="text-rose-950 text-5xl font-extrabold leading-[1.1] tracking-tight @[480px]:text-6xl">
+                Understand Your Body, <span class="text-primary">Naturally.</span>
+</h1>
+<p class="text-rose-700/80 text-lg leading-relaxed max-w-[540px]">
+                Track your unique rhythm, log daily symptoms, and discover holistic, natural remedies tailored specifically to your hormonal phase.
+              </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="flex min-w-[200px] cursor-pointer items-center justify-center rounded-xl h-14 px-8 bg-accent text-white text-lg font-bold shadow-lg shadow-accent/30 hover:bg-accent/90 transition-all hover:scale-[1.02]">
+                Start Tracking
+              </button>
+<button class="flex min-w-[180px] cursor-pointer items-center justify-center rounded-xl h-14 px-8 border-2 border-rose-200 text-rose-800 text-lg font-bold hover:bg-rose-50 transition-all">
+                Learn More
+              </button>
+</div>
+</div>
+<div class="w-full @[864px]:w-1/2">
+<div class="relative w-full aspect-square bg-gradient-to-tr from-rose-200 via-rose-100 to-white rounded-[2.5rem] overflow-hidden shadow-2xl border-4 border-white">
+<div class="absolute inset-0 bg-cover bg-center mix-blend-multiply opacity-70" data-alt="Serene woman enjoying natural sunlight in nature" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAbE9_vxUZBBaouLc_NT9k5VaxmIHuGTuFPFwF56qghWTAqAbb--oAtbSSJzxh7_k32Jh5K9wyk8OeBIBF927-gI98wD4C2JIwbqJDXOsWRWoFXnN5QbLMvdZNp7RFXgVToNci8Sfxbw-eYYYsVQGcBnwrT2NY2brEdUNpIWFQVPEeqtd508Y1jl-4BIC1jI9pPh72SfKgaJyMGUtO8QSEK4fNJ7zDrhkMrfCQbqsdWYabs9s5bKzEnx4tzt_mrfp_7zW9QsQpg3k8");'></div>
+<div class="absolute top-10 right-10 bg-white/95 backdrop-blur-sm p-5 rounded-2xl shadow-xl flex items-center gap-4 border border-rose-100">
+<div class="p-2 bg-rose-500/10 rounded-lg">
+<span class="material-symbols-outlined text-rose-500" data-icon="favorite">favorite</span>
+</div>
+<div>
+<p class="text-[10px] text-rose-400 font-bold uppercase tracking-wider">Current Phase</p>
+<p class="text-sm font-bold text-rose-900">Luteal Phase</p>
+</div>
+</div>
+<div class="absolute bottom-10 left-10 bg-white/95 backdrop-blur-sm p-5 rounded-2xl shadow-xl flex items-center gap-4 border border-rose-100">
+<div class="p-2 bg-rose-400/10 rounded-lg text-rose-600">
+<span class="material-symbols-outlined" data-icon="spa">spa</span>
+</div>
+<div>
+<p class="text-[10px] text-rose-400 font-bold uppercase tracking-wider">Today's Tea</p>
+<p class="text-sm font-bold text-rose-900">Raspberry Leaf</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1280px] mx-auto px-6 py-20 @container border-t border-rose-100">
+<div class="flex flex-col gap-12 text-center items-center mb-16">
+<div class="max-w-[720px] flex flex-col gap-4">
+<h2 class="text-rose-950 text-3xl md:text-4xl font-black tracking-tight">Empowering Your Cycle Journey</h2>
+<p class="text-rose-700/80 text-base md:text-lg">Comprehensive tools designed specifically for your reproductive health and holistic well-being.</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex flex-col gap-6 rounded-3xl border border-rose-100 bg-white p-8 transition-all hover:shadow-xl hover:-translate-y-1 hover:border-rose-200">
+<div class="w-14 h-14 flex items-center justify-center rounded-2xl bg-rose-50 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="calendar_month">calendar_month</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-rose-900 text-xl font-bold">Cycle Predictions</h3>
+<p class="text-rose-700/70 text-sm leading-relaxed">
+                Our advanced algorithms provide accurate forecasts for your next period, ovulation day, and fertile window using your unique data.
+              </p>
+</div>
+</div>
+<div class="flex flex-col gap-6 rounded-3xl border border-rose-100 bg-white p-8 transition-all hover:shadow-xl hover:-translate-y-1 hover:border-rose-200">
+<div class="w-14 h-14 flex items-center justify-center rounded-2xl bg-rose-50 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="edit_note">edit_note</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-rose-900 text-xl font-bold">Symptom Logging</h3>
+<p class="text-rose-700/70 text-sm leading-relaxed">
+                Log over 50+ symptoms, moods, and lifestyle factors. Identify patterns in your cravings, energy levels, and skin health effortlessly.
+              </p>
+</div>
+</div>
+<div class="flex flex-col gap-6 rounded-3xl border border-rose-100 bg-white p-8 transition-all hover:shadow-xl hover:-translate-y-1 hover:border-rose-200">
+<div class="w-14 h-14 flex items-center justify-center rounded-2xl bg-rose-50 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="self_improvement">self_improvement</span>
+</div>
+<div class="flex flex-col gap-3">
+<h3 class="text-rose-900 text-xl font-bold">Remedy Hub</h3>
+<p class="text-rose-700/70 text-sm leading-relaxed">
+                Access a curated library of science-backed herbal teas, yoga poses, and nutritional advice tailored to alleviate cycle-related discomfort.
+              </p>
+</div>
+</div>
+</div>
+</section>
+<section class="bg-rose-50/50 py-20">
+<div class="max-w-[1280px] mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end gap-6 mb-12">
+<div class="flex flex-col gap-2">
+<h2 class="text-rose-950 text-3xl font-bold">Explore the Remedy Hub</h2>
+<p class="text-rose-700/80">Natural relief for every phase of your cycle.</p>
+</div>
+<a class="text-primary font-bold flex items-center gap-2 hover:gap-3 transition-all hover:underline" href="#">
+              View all remedies <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-5 shadow-lg">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="Herbal tea cups with dried herbs and flowers" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAAZ1avSKoCkIJUuEb0VsiGAuxZO0DksPfM658-E9CQkitAAyjUmwZGeZfl6O5CdhWTFHn80voGxf1WT84Je962dTVvGAUMjrH0t56Ncv72DIn8CI3PYHsbranPkHo-yCJ-n2qVMGjrBVSK6tR5GaVZRzzo9Mo27jGw6dM0l9kxLLqxhzSIbBuOHL9wUy9MqwN7LS4Mk77grDTEt-ypjLNCXF6UtHzVzBkuqOhvYe4GPRuzYMgNdQJJoSD5gx0wgDPQbfoauBINBAI");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-rose-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-rose-900 text-lg font-bold group-hover:text-primary transition-colors">Herbal Teas for Cramps</h3>
+<p class="text-rose-600/70 text-sm">Soothing blends featuring ginger and chamomile.</p>
+</div>
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-5 shadow-lg">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A person performing a gentle yoga pose on a mat" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAoUfDjRUAtA7RuytvVB1Z4NFEmkXe8BSnuPLDksHPfwA3IVNthmqy1o8YyqOtSuPUEktbqGhKddr152jInFFXOfSYGCncHC9MVtGFln9wL-wGYraBoF6wYDZZ3JxkCAPQ94BXmt5iOcQx57VVXSSDhNULrV_EKIgblnfDKYLjYpOp7AXmpnV0T7LH_I_fWSVZvQcXf4BwVMy347Bbjevp1jawbmalGtbNb25uOECRTCJkV880CWCljf8AwhJuO3pspkJT0LQIJ3g0");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-rose-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-rose-900 text-lg font-bold group-hover:text-primary transition-colors">Restorative Yoga</h3>
+<p class="text-rose-600/70 text-sm">Gentle movements to ease pelvic tension and bloating.</p>
+</div>
+<div class="group cursor-pointer">
+<div class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden mb-5 shadow-lg">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110" data-alt="A colorful healthy meal with avocado, leafy greens and seeds" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDt17vVixC40vib23hUaAobkZ6thkCHUCD1ENkurFvtIIYGeVklYUwi30v68Juf8vY-l7m0lhVJ2ZKI4sd-4a0YdQiW4w9EW9zYo5y9opSL-unzf4Um--292qEWgtvIuMhlM32cyjkvc0aCaY_pWK9W6ymH0TeaPP069y8oGE5Mo_jy3cbTBA9qbGHlskuqCfH2IM174MgnHKcn_6juSyrUUoXHuDDijoXSD-zYsfrU1tdK_wau_D0RMpDeh1i50on8_qKVDzwGClk");'></div>
+<div class="absolute inset-0 bg-gradient-to-t from-rose-900/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h3 class="text-rose-900 text-lg font-bold group-hover:text-primary transition-colors">Nutrition for Hormones</h3>
+<p class="text-rose-600/70 text-sm">Magnesium-rich foods for your luteal phase.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="max-w-[1280px] mx-auto px-6 py-24 @container">
+<div class="bg-gradient-to-br from-rose-100 to-rose-50 rounded-[3rem] p-10 md:p-24 text-center relative overflow-hidden border border-rose-200 shadow-xl">
+<div class="absolute top-0 right-0 w-96 h-96 bg-primary/5 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<div class="absolute bottom-0 left-0 w-96 h-96 bg-accent/5 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2"></div>
+<div class="relative z-10 flex flex-col items-center gap-10">
+<div class="flex flex-col gap-4">
+<h2 class="text-rose-950 text-4xl md:text-5xl font-black tracking-tight max-w-[800px]">Ready to find your flow?</h2>
+<p class="text-rose-800 text-lg md:text-xl max-w-[600px] mx-auto opacity-90">
+                Join thousands of women managing their menstrual health with science, nature, and ease.
+              </p>
+</div>
+<div class="flex flex-wrap justify-center gap-4">
+<button class="flex min-w-[240px] cursor-pointer items-center justify-center rounded-xl h-16 px-10 bg-accent text-white text-xl font-bold shadow-2xl shadow-accent/40 transition-all hover:bg-accent/90 hover:scale-105 active:scale-95">
+                Get Started for Free
+              </button>
+</div>
+<p class="text-rose-400 text-sm font-semibold tracking-wide uppercase">No credit card required • Private &amp; Secure</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-rose-100 bg-white py-16">
+<div class="max-w-[1280px] mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-16">
+<div class="col-span-1 md:col-span-1 flex flex-col gap-6">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="water_drop">water_drop</span>
+<h2 class="text-rose-950 text-xl font-bold tracking-tight">LunaCycle</h2>
+</div>
+<p class="text-rose-700/60 text-sm leading-relaxed">
+            Holistic menstrual tracking designed for your body's natural wisdom. Reconnecting you to your cycle.
+          </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-rose-50 flex items-center justify-center text-rose-400 hover:text-primary hover:bg-rose-100 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="public">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-rose-50 flex items-center justify-center text-rose-400 hover:text-primary hover:bg-rose-100 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="share">share</span>
+</a>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="text-rose-900 font-bold uppercase text-xs tracking-[0.2em]">Product</h4>
+<nav class="flex flex-col gap-4">
+<a class="text-rose-700/70 hover:text-primary text-sm font-medium transition-colors" href="#">Period Tracker</a>
+<a class="text-rose-700/70 hover:text-primary text-sm font-medium transition-colors" href="#">Remedy Hub</a>
+<a class="text-rose-700/70 hover:text-primary text-sm font-medium transition-colors" href="#">Hormone Basics</a>
+</nav>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="text-rose-900 font-bold uppercase text-xs tracking-[0.2em]">Company</h4>
+<nav class="flex flex-col gap-4">
+<a class="text-rose-700/70 hover:text-primary text-sm font-medium transition-colors" href="#">About Us</a>
+<a class="text-rose-700/70 hover:text-primary text-sm font-medium transition-colors" href="#">Careers</a>
+<a class="text-rose-700/70 hover:text-primary text-sm font-medium transition-colors" href="#">Privacy Policy</a>
+</nav>
+</div>
+<div class="flex flex-col gap-6">
+<h4 class="text-rose-900 font-bold uppercase text-xs tracking-[0.2em]">Community</h4>
+<nav class="flex flex-col gap-4">
+<a class="text-rose-700/70 hover:text-primary text-sm font-medium transition-colors" href="#">Support Center</a>
+<a class="text-rose-700/70 hover:text-primary text-sm font-medium transition-colors" href="#">User Stories</a>
+<a class="text-rose-700/70 hover:text-primary text-sm font-medium transition-colors" href="#">Partner With Us</a>
+</nav>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-6 mt-16 pt-8 border-t border-rose-50 flex flex-col md:flex-row justify-between items-center gap-6">
+<p class="text-rose-300 text-xs font-medium">© 2024 LunaCycle Health. All rights reserved.</p>
+<p class="text-rose-300 text-xs italic text-center md:text-right max-w-md">Disclaimer: This app is for educational purposes and does not replace professional medical advice.</p>
+</div>
+</footer>
+</div>
+
+</body></html>
+
+
+
+
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pink Remedy &amp; Wellness Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        :root {
+            --rose-pink: #E36B8F;
+            --magenta-primary: #D4145A;
+            --soft-blush: #FFF0F3;
+            --deep-berry: #4A1E2C;
+            --accent-pink: #FBDAE1;
+        }
+        @layer base {
+            h1, h2, h3 {
+                font-family: 'Playfair Display', serif;
+            }
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#D4145A",
+                        "rose": "#E36B8F",
+                        "blush": "#FFF0F3",
+                        "berry": "#4A1E2C",
+                        "background-light": "#FDF7F8",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "0.75rem", "xl": "1.25rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light font-display text-berry min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-rose/10 px-6 lg:px-10 py-4 bg-white/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-10">
+<div class="flex items-center gap-3">
+<div class="size-10 flex items-center justify-center rounded-xl bg-primary text-white shadow-lg shadow-primary/20">
+<span class="material-symbols-outlined text-2xl">spa</span>
+</div>
+<h2 class="text-rose text-xl font-bold leading-tight tracking-tight">Pink Remedy Hub</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-500 hover:text-primary text-sm font-semibold transition-colors" href="#">Dashboard</a>
+<a class="text-primary text-sm font-bold border-b-2 border-primary pb-1" href="#">Remedy Hub</a>
+<a class="text-slate-500 hover:text-primary text-sm font-semibold transition-colors" href="#">Cycle Tracker</a>
+<a class="text-slate-500 hover:text-primary text-sm font-semibold transition-colors" href="#">Community</a>
+</nav>
+</div>
+<div class="flex flex-1 justify-end gap-5 items-center">
+<label class="hidden sm:flex flex-col min-w-40 h-10 max-w-64">
+<div class="flex w-full flex-1 items-stretch rounded-full h-full overflow-hidden border border-rose/20 bg-blush/50 px-3">
+<div class="text-rose flex items-center justify-center pr-2">
+<span class="material-symbols-outlined text-lg">search</span>
+</div>
+<input class="form-input flex w-full min-w-0 flex-1 border-none bg-transparent focus:outline-0 focus:ring-0 placeholder:text-rose/50 text-sm" placeholder="Search remedies..."/>
+</div>
+</label>
+<button class="flex items-center justify-center rounded-full h-10 w-10 bg-blush text-rose hover:bg-rose hover:text-white transition-all">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 ring-2 ring-primary ring-offset-2" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCcJ9ELX0Ri1oM1yKvLVTp24w2wrAn2-rYfQhQspE24LNqKJcrZLNBn0hA6AlprKPYm0TORV8MgHP4JuDQ742KCpyf7W31YBU4L-vkk9Jx9ffWOle5io8w1yKnCJnhDolqvUYg8ca5kYPhvL5_N6501BI4DqN1tNFkU8r1IilcCfbIPbWNL2II9ie42KIfY48aAi7zq_QGGzZ3KWhAtunicHBc5X5yyFrPxrg7ghXyeHQ9GdpOdkqLnXroRC3-FdSMClHbcEbcvTXs");'></div>
+</div>
+</header>
+<main class="flex flex-1 flex-col lg:flex-row gap-8 p-6 lg:p-12 max-w-[1440px] mx-auto w-full">
+<aside class="w-full lg:w-72 flex flex-col gap-6">
+<div class="bg-white rounded-xl p-6 border border-rose/10 shadow-sm">
+<div class="mb-6">
+<h3 class="text-[10px] font-extrabold uppercase tracking-[0.2em] text-rose/60 mb-2">Cycle Phase</h3>
+<div class="flex items-center gap-3">
+<div class="p-2 bg-blush rounded-lg">
+<span class="material-symbols-outlined text-primary">blood_pressure</span>
+</div>
+<div>
+<p class="text-berry font-bold text-lg leading-none">Luteal Phase</p>
+<p class="text-xs text-rose font-medium mt-1">Day 21 of 28</p>
+</div>
+</div>
+</div>
+<nav class="flex flex-col gap-2">
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary text-white shadow-md shadow-primary/20 transition-transform active:scale-95" href="#">
+<span class="material-symbols-outlined text-lg">menu_book</span>
+<span class="text-sm font-bold">All Remedies</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-rose hover:bg-blush transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">auto_awesome</span>
+<span class="text-sm font-bold">Daily Rituals</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-rose hover:bg-blush transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">favorite</span>
+<span class="text-sm font-bold">Saved Items</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 rounded-xl text-rose hover:bg-blush transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">science</span>
+<span class="text-sm font-bold">Scientific Index</span>
+</a>
+</nav>
+</div>
+<div class="bg-primary text-white rounded-xl p-6 shadow-xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-white/10 rounded-full -mr-8 -mt-8"></div>
+<div class="flex items-center gap-2 mb-4 relative z-10">
+<span class="material-symbols-outlined">self_improvement</span>
+<h3 class="text-lg font-serif">Daily Rituals</h3>
+</div>
+<p class="text-sm text-pink-100 leading-relaxed mb-6 relative z-10">
+                        Nurture your body during this grounding phase. Focus on warmth and introspection.
+                    </p>
+<ul class="space-y-4 relative z-10">
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-sm bg-white/20 p-1 rounded-full">check</span>
+<span class="text-xs font-medium">Warm Mugwort Tea at sunset</span>
+</li>
+<li class="flex items-start gap-3">
+<span class="material-symbols-outlined text-sm bg-white/20 p-1 rounded-full">check</span>
+<span class="text-xs font-medium">15m Legs-up-the-wall yoga</span>
+</li>
+</ul>
+</div>
+</aside>
+<section class="flex-1 flex flex-col gap-8">
+<div class="flex flex-col gap-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h1 class="text-4xl font-serif text-berry">Holistic Remedy Library</h1>
+<p class="text-rose font-medium mt-2">Premium natural solutions tailored to your rhythm.</p>
+</div>
+<button class="bg-primary hover:bg-berry text-white font-bold py-3 px-8 rounded-full shadow-lg shadow-primary/20 transition-all active:scale-95 text-sm uppercase tracking-widest">
+                            Log Symptoms
+                        </button>
+</div>
+<div class="flex flex-wrap gap-3 py-2">
+<button class="flex items-center gap-2 px-6 py-2 rounded-full bg-primary text-white text-sm font-bold shadow-md">
+                            All
+                        </button>
+<button class="flex items-center gap-2 px-6 py-2 rounded-full bg-white border border-rose/20 text-rose text-sm font-bold hover:bg-blush transition-all">
+<span class="material-symbols-outlined text-lg">medical_services</span> Cramps
+                        </button>
+<button class="flex items-center gap-2 px-6 py-2 rounded-full bg-white border border-rose/20 text-rose text-sm font-bold hover:bg-blush transition-all">
+<span class="material-symbols-outlined text-lg">water_drop</span> Bloating
+                        </button>
+<button class="flex items-center gap-2 px-6 py-2 rounded-full bg-white border border-rose/20 text-rose text-sm font-bold hover:bg-blush transition-all">
+<span class="material-symbols-outlined text-lg">sentiment_satisfied</span> Mood
+                        </button>
+<button class="flex items-center gap-2 px-6 py-2 rounded-full bg-white border border-rose/20 text-rose text-sm font-bold hover:bg-blush transition-all">
+<span class="material-symbols-outlined text-lg">battery_alert</span> Fatigue
+                        </button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-white rounded-2xl border border-rose/10 overflow-hidden group hover:shadow-xl hover:shadow-rose/5 transition-all flex flex-col">
+<div class="h-48 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-berry/40 to-transparent z-10"></div>
+<div class="absolute top-4 left-4 z-20 bg-white/90 backdrop-blur-sm text-primary text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest">Cramps</div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8pR7o5HqXocJc5qKy0lSCO56CSA5j1QDyjYYxmUJd96vtgNVXu4Z6ug4KPy_74iEDR0pCD-yGsYCDbfmjCFE5A_Gq7xgDAiLFiKhESnV43IzuKl3f2G9tjx4sFuhw_BtAuy8dcADPkZuwQ3EtINmrWnGebagmnOKqndV9SlnuSH79pYdNDxq5BqSyaANUfxhkmPAWjkTUFO5ETj4sJrYXRI4w34dQ5jmA9RpTdiT5QMAOUQhmLba8U6n2P-53qsgT1e9xmZZU4zY"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-2xl font-serif text-berry mb-3">Ginger &amp; Raspberry Leaf Tea</h3>
+<p class="text-sm text-slate-500 leading-relaxed mb-6 flex-1">A potent anti-inflammatory infusion designed to relax uterine muscles and reduce prostaglandin levels naturally.</p>
+<div class="space-y-4 mb-6">
+<div class="p-4 rounded-xl bg-blush/60 border border-rose/5">
+<h4 class="text-[10px] font-black text-primary flex items-center gap-2 mb-2 uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">cooking</span> Preparation
+                                    </h4>
+<p class="text-xs text-berry leading-relaxed">Steep 1 tsp dried raspberry leaf and 3 slices fresh ginger in 250ml boiling water for 10 mins.</p>
+</div>
+<div class="px-1">
+<h4 class="text-[10px] font-black text-rose/60 flex items-center gap-2 mb-2 uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">verified</span> Scientific Backing
+                                    </h4>
+<p class="text-xs text-slate-500 italic leading-relaxed">"Zingibain in ginger acts as a natural COX-2 inhibitor, similar to traditional pain relief mechanisms."</p>
+</div>
+</div>
+<button class="w-full py-3 bg-blush text-primary rounded-xl text-xs font-black uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+                                View Full Guide
+                            </button>
+</div>
+</div>
+<div class="bg-white rounded-2xl border border-rose/10 overflow-hidden group hover:shadow-xl hover:shadow-rose/5 transition-all flex flex-col">
+<div class="h-48 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-berry/40 to-transparent z-10"></div>
+<div class="absolute top-4 left-4 z-20 bg-white/90 backdrop-blur-sm text-primary text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest">Bloating</div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB90L2Pw0i7nzalmgwETuyVgkhNjvDQhRkRL1ncthf8n5c8kfK1ExRjYdBvIKMYWrPuhY8z45isvUhL7uZOj75fvgS_O4poqeaV-xBkwTkTyZ1y0mWY8tkOydt-xWeRjKu8NfLB05m34Cpc0Ykxk1zqC1SbcTyFCC_eGQdvi24zRUcz99rvQo6p3Dy13TQc95i3cH6TyfHKDBlG-Ond7nexDzk9Ix3LKQ6wAG7atFcpITTrhJt-AR2JDmMMInkohagTh8twStEjOz8"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-2xl font-serif text-berry mb-3">Magnesium-Rich Seed Mix</h3>
+<p class="text-sm text-slate-500 leading-relaxed mb-6 flex-1">Pumpkin and sunflower seeds help regulate fluid balance and reduce water retention during the luteal phase.</p>
+<div class="space-y-4 mb-6">
+<div class="p-4 rounded-xl bg-blush/60 border border-rose/5">
+<h4 class="text-[10px] font-black text-primary flex items-center gap-2 mb-2 uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">nutrition</span> Dietary Tip
+                                    </h4>
+<p class="text-xs text-berry leading-relaxed">Mix 2 tbsp pumpkin seeds with 1 tbsp hemp hearts. Add to morning oats or yogurt bowl.</p>
+</div>
+<div class="px-1">
+<h4 class="text-[10px] font-black text-rose/60 flex items-center gap-2 mb-2 uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">verified</span> Scientific Backing
+                                    </h4>
+<p class="text-xs text-slate-500 italic leading-relaxed">"Magnesium intake is statistically linked to reduced pre-menstrual bloating in clinical trials."</p>
+</div>
+</div>
+<button class="w-full py-3 bg-blush text-primary rounded-xl text-xs font-black uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+                                View Full Guide
+                            </button>
+</div>
+</div>
+<div class="bg-white rounded-2xl border border-rose/10 overflow-hidden group hover:shadow-xl hover:shadow-rose/5 transition-all flex flex-col">
+<div class="h-48 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-berry/40 to-transparent z-10"></div>
+<div class="absolute top-4 left-4 z-20 bg-white/90 backdrop-blur-sm text-primary text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest">Mood</div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCfxQXJdNx-XcwuUA6VdDR65OtnIR39apjDWwRzfaN1yJzzDFQ8sN1Rb4A6Hhvufktq5LO5hwvXIk54Bg_-kqgbmcf37CRWa-AJo4Z8K69-YW_FxOv3E05a_xiV6ZAd03aAwFcI7j3rAgmksjqB7k8P3bmbhgy7Wi6fhbEMqAC3WO7D7b4e9F8Fp2b4r79IcMcWVX492jtNFyDFG_Kd8eUW26c4w4UFW9E6C2yH_ooR6hmKAVEQSckAKvnPFMGeVef-cRcLk5095Ys"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-2xl font-serif text-berry mb-3">Chamomile &amp; Apigenin Soak</h3>
+<p class="text-sm text-slate-500 leading-relaxed mb-6 flex-1">A topical approach to calm the nervous system and stabilize mood swings during hormonal shifts.</p>
+<div class="space-y-4 mb-6">
+<div class="p-4 rounded-xl bg-blush/60 border border-rose/5">
+<h4 class="text-[10px] font-black text-primary flex items-center gap-2 mb-2 uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">spa</span> Method
+                                    </h4>
+<p class="text-xs text-berry leading-relaxed">Add 2 cups of Epsom salts and 5 drops of Chamomile oil to a warm bath (38°C).</p>
+</div>
+<div class="px-1">
+<h4 class="text-[10px] font-black text-rose/60 flex items-center gap-2 mb-2 uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">verified</span> Scientific Backing
+                                    </h4>
+<p class="text-xs text-slate-500 italic leading-relaxed">"Apigenin binds to GABA receptors in the brain, producing a natural sedative effect."</p>
+</div>
+</div>
+<button class="w-full py-3 bg-blush text-primary rounded-xl text-xs font-black uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+                                View Full Guide
+                            </button>
+</div>
+</div>
+<div class="bg-white rounded-2xl border border-rose/10 overflow-hidden group hover:shadow-xl hover:shadow-rose/5 transition-all flex flex-col">
+<div class="h-48 overflow-hidden relative">
+<div class="absolute inset-0 bg-gradient-to-t from-berry/40 to-transparent z-10"></div>
+<div class="absolute top-4 left-4 z-20 bg-white/90 backdrop-blur-sm text-primary text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-widest">Fatigue</div>
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5YbpVPoJqUIJMAFw73tvN8kAklji9bWzDKE5-60QDw10IXVZK7Jg4ev9hmm5AOmdIR3XWVoeNg07yBTOCKB26XZo0tM7lRNnHy9Wk03mch9e2KYv4n2TNCVmksBqxFOk7xJjl7Fx8KCXtLUoKU9_z3Qq9Iyu9zYPHvejy88jmqWonOsHZ8DtwXGP4j8hyWmznW8oTaOIGIbVTC-EmLwk8LLzy-NHHEoy-pw8iev_68-Sg5KrtbgOW6rTbwWuaBo6IqF4mGikIZJU"/>
+</div>
+<div class="p-6 flex-1 flex flex-col">
+<h3 class="text-2xl font-serif text-berry mb-3">Iron-Infused Folate Salad</h3>
+<p class="text-sm text-slate-500 leading-relaxed mb-6 flex-1">Fight cycle-related lethargy by boosting blood oxygenation with bioavailable iron sources.</p>
+<div class="space-y-4 mb-6">
+<div class="p-4 rounded-xl bg-blush/60 border border-rose/5">
+<h4 class="text-[10px] font-black text-primary flex items-center gap-2 mb-2 uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">restaurant</span> Meal Prep
+                                    </h4>
+<p class="text-xs text-berry leading-relaxed">Spinach base with roasted beetroot, oranges, and a squeeze of fresh lemon juice.</p>
+</div>
+<div class="px-1">
+<h4 class="text-[10px] font-black text-rose/60 flex items-center gap-2 mb-2 uppercase tracking-widest">
+<span class="material-symbols-outlined text-sm">verified</span> Scientific Backing
+                                    </h4>
+<p class="text-xs text-slate-500 italic leading-relaxed">"Vitamin C significantly increases the absorption of non-heme iron from leafy greens."</p>
+</div>
+</div>
+<button class="w-full py-3 bg-blush text-primary rounded-xl text-xs font-black uppercase tracking-widest hover:bg-primary hover:text-white transition-all">
+                                View Full Guide
+                            </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="border-t border-rose/10 bg-white p-10 text-center">
+<div class="max-w-[1440px] mx-auto">
+<div class="flex items-center justify-center gap-2 text-primary mb-4">
+<span class="material-symbols-outlined">spa</span>
+<span class="font-serif text-lg font-bold">Pink Remedy</span>
+</div>
+<p class="text-[10px] text-rose/60 uppercase tracking-widest leading-relaxed max-w-2xl mx-auto">
+                    © 2024 PINK REMEDY &amp; WELLNESS HUB. INFORMATION PROVIDED FOR EDUCATIONAL PURPOSES ONLY. ALWAYS CONSULT A HEALTHCARE PROFESSIONAL BEFORE STARTING NEW TREATMENTS.
+                </p>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>
+
+
+
+<html class="light" lang="en"><head></head><body class="font-display text-rose-950 min-h-screen">``` Krank - Cycle Tracking Dashboard
+
+
+
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Bloom - Pink Cycle Tracking Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41c6d","primary-light": "#fdf2f7","primary-medium": "#fbcfdf","background-main": "#fff9fa","surface": "#ffffff",
+                        "border-soft": "#fce4ec",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.6rem", "xl": "1rem", "2xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer base {
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            }
+            .active-icon {
+                font-variation-settings: 'FILL' 1;
+            }
+        }
+        .progress-ring__circle {
+            transition: stroke-dashoffset 0.35s;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+        body {
+            background-color: theme('colors.background-main');
+        }
+    </style>
+
+
+<div class="relative flex min-h-screen flex-col overflow-x-hidden">
+<header class="flex items-center justify-between border-b border-primary-medium/30 px-6 py-4 bg-white/80 backdrop-blur-md sticky top-0 z-50">
+<div class="flex items-center gap-8">
+<div class="flex items-center gap-3 text-primary">
+<span class="material-symbols-outlined text-3xl active-icon">potted_plant</span>
+<h2 class="text-xl font-extrabold tracking-tight">Bloom</h2>
+</div>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-primary text-sm font-bold border-b-2 border-primary pb-1" href="#">Dashboard</a>
+<a class="text-rose-400 text-sm font-medium hover:text-primary transition-colors" href="#">Calendar</a>
+<a class="text-rose-400 text-sm font-medium hover:text-primary transition-colors" href="#">Remedies</a>
+<a class="text-rose-400 text-sm font-medium hover:text-primary transition-colors" href="#">Community</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-rose-300">search</span>
+<input class="bg-primary-light border-none rounded-full pl-10 pr-4 py-2 text-sm w-64 focus:ring-2 focus:ring-primary/20 text-rose-900 placeholder-rose-300" placeholder="Search wellness..." type="text"/>
+</div>
+<button class="p-2 rounded-full bg-primary-light text-primary hover:bg-primary-medium transition-colors">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 rounded-full bg-primary-light text-primary hover:bg-primary-medium transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+<div class="h-10 w-10 rounded-full bg-primary-medium border-2 border-white overflow-hidden shadow-sm">
+<img alt="User profile" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuArPb3Z00l8tSMYxLjgkbSsGHIGHbvBfuS5YYtnMqO_rgLW7Gdlux2Kfwu4Vpr2Esd6oTCkaiDgvChRKhp999mhGGwV8-DU1psIQemuxePLtmF3UvBMN4NeHvf-BQN125Zv3qUz6wwRA83Eov30ner6a0NxRCv5EuR7NyDmrKfRDBkchdCRsq2ZGs-UUy4qxr-2uFUoirUm8n8qBokl4jxuUTIixIg9CeSLLErraLIxPgZPErjkGzJqrInH29KauLe2EA_C64fS1lM"/>
+</div>
+</div>
+</header>
+<main class="flex-1 max-w-7xl mx-auto w-full p-4 md:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
+<section class="lg:col-span-8 space-y-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<h1 class="text-3xl font-bold text-rose-900">Hello, Alex</h1>
+<p class="text-rose-400 mt-1 font-medium">You're on <span class="text-primary font-bold">Day 12</span> of your cycle.</p>
+</div>
+<div class="bg-primary/10 border border-primary/20 rounded-2xl px-5 py-2.5 flex items-center gap-3">
+<span class="material-symbols-outlined text-primary active-icon">auto_awesome</span>
+<span class="text-primary font-bold text-sm">Follicular Phase: High Energy</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-white p-8 rounded-3xl shadow-[0_8px_30px_rgb(253,228,236,0.5)] border border-primary-medium/20 flex flex-col items-center justify-center text-center md:col-span-2 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-light to-transparent opacity-60"></div>
+<div class="relative z-10">
+<div class="relative w-52 h-52 flex items-center justify-center mb-4">
+<svg class="w-full h-full">
+<circle class="text-primary-light" cx="104" cy="104" fill="transparent" r="88" stroke="currentColor" stroke-width="8"></circle>
+<circle class="text-primary progress-ring__circle" cx="104" cy="104" fill="transparent" r="88" stroke="currentColor" stroke-dasharray="552.92" stroke-dashoffset="200" stroke-linecap="round" stroke-width="12"></circle>
+</svg>
+<div class="absolute flex flex-col items-center">
+<span class="text-5xl font-extrabold text-rose-900">12</span>
+<span class="text-[10px] uppercase font-bold tracking-[0.2em] text-rose-400">Day of Cycle</span>
+</div>
+</div>
+<div class="flex gap-10 justify-center text-sm">
+<div class="flex flex-col">
+<span class="text-rose-400 font-medium">Next Period</span>
+<span class="font-extrabold text-xl text-rose-900">14 Days</span>
+</div>
+<div class="w-px bg-primary-medium/40"></div>
+<div class="flex flex-col">
+<span class="text-rose-400 font-medium">Ovulation</span>
+<span class="font-extrabold text-xl text-rose-900">2 Days</span>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white p-6 rounded-3xl shadow-[0_8px_30px_rgb(253,228,236,0.5)] border border-primary-medium/20 flex flex-col gap-4">
+<h3 class="font-bold text-lg text-rose-900">Daily Log</h3>
+<p class="text-sm text-rose-400 font-medium">How are you feeling today?</p>
+<div class="grid grid-cols-3 gap-3">
+<button class="flex flex-col items-center gap-2 p-3 rounded-2xl bg-primary-light hover:bg-primary-medium/40 transition-all border border-transparent">
+<span class="material-symbols-outlined text-primary active-icon">sentiment_satisfied</span>
+<span class="text-[9px] font-bold uppercase text-primary">Good</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-3 rounded-2xl bg-slate-50 hover:border-primary-medium border border-transparent transition-all">
+<span class="material-symbols-outlined text-rose-300 active-icon">sentiment_neutral</span>
+<span class="text-[9px] font-bold uppercase text-rose-400">Tired</span>
+</button>
+<button class="flex flex-col items-center gap-2 p-3 rounded-2xl bg-slate-50 hover:border-primary-medium border border-transparent transition-all">
+<span class="material-symbols-outlined text-rose-300 active-icon">sentiment_dissatisfied</span>
+<span class="text-[9px] font-bold uppercase text-rose-400">Crampy</span>
+</button>
+</div>
+<div class="mt-2 space-y-3">
+<label class="text-[10px] font-extrabold uppercase tracking-widest text-rose-300">Add Symptoms</label>
+<div class="flex flex-wrap gap-2">
+<span class="px-3 py-1 bg-primary text-white text-[11px] font-bold rounded-full shadow-sm">Headache</span>
+<span class="px-3 py-1 bg-primary-light text-primary text-[11px] font-bold rounded-full border border-primary-medium cursor-pointer">+ Add More</span>
+</div>
+</div>
+<button class="mt-auto w-full bg-primary text-white font-bold py-3.5 rounded-2xl shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform">Save Log</button>
+</div>
+</div>
+<div class="bg-white p-6 rounded-3xl shadow-[0_8px_30px_rgb(253,228,236,0.5)] border border-primary-medium/20">
+<div class="flex items-center justify-between mb-6">
+<h3 class="font-bold text-lg text-rose-900">Calendar Preview</h3>
+<button class="text-primary text-sm font-bold flex items-center gap-1 hover:gap-2 transition-all">Full Calendar <span class="material-symbols-outlined text-sm">arrow_forward</span></button>
+</div>
+<div class="grid grid-cols-7 gap-2 text-center text-[10px] font-extrabold text-rose-300 mb-2 tracking-widest uppercase">
+<span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+</div>
+<div class="grid grid-cols-7 gap-2">
+<div class="aspect-square flex items-center justify-center rounded-xl text-rose-200">28</div>
+<div class="aspect-square flex items-center justify-center rounded-xl text-rose-200">29</div>
+<div class="aspect-square flex items-center justify-center rounded-xl text-rose-200">30</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">1</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">2</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">3</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">4</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">5</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">6</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">7</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">8</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">9</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">10</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">11</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-primary text-white font-extrabold shadow-lg shadow-primary/30">12</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">13</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-rose-100 text-rose-900 border border-primary-medium/50 font-extrabold" title="Predicted Ovulation">14</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">15</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">16</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">17</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">18</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">19</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">20</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">21</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">22</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">23</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">24</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-slate-50 text-rose-400 font-medium">25</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-primary-light text-primary font-bold border border-dashed border-primary-medium">26</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-primary-light text-primary font-bold border border-dashed border-primary-medium">27</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-primary-light text-primary font-bold border border-dashed border-primary-medium">28</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-primary-light text-primary font-bold border border-dashed border-primary-medium">29</div>
+<div class="aspect-square flex items-center justify-center rounded-xl bg-primary-light text-primary font-bold border border-dashed border-primary-medium">30</div>
+</div>
+<div class="mt-6 flex gap-6 text-[11px] font-bold text-rose-400">
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+<span>Current Day</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full border border-dashed border-primary-medium bg-primary-light"></div>
+<span>Predicted Period</span>
+</div>
+<div class="flex items-center gap-2">
+<div class="w-2.5 h-2.5 rounded-full bg-rose-200 border border-primary-medium"></div>
+<span>Ovulation Window</span>
+</div>
+</div>
+</div>
+</section>
+<aside class="lg:col-span-4 space-y-6">
+<div class="bg-primary-light p-6 rounded-3xl border border-primary-medium/40 shadow-sm">
+<h3 class="font-bold text-lg mb-5 flex items-center gap-2 text-rose-900">
+<span class="material-symbols-outlined text-primary active-icon">spa</span>
+                    Personalized Remedies
+                </h3>
+<div class="space-y-4">
+<div class="group bg-white p-4 rounded-2xl border border-white hover:border-primary-medium transition-all cursor-pointer shadow-sm">
+<div class="flex gap-4">
+<div class="w-16 h-16 rounded-xl bg-primary-light overflow-hidden shrink-0">
+<img alt="Dark chocolate and nuts" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGg8_jTUPpn-Q0_z2ox9boKqHt0jAG22Tw-GebX5jEIT4SyjnM3UDu6eVx_DExj3hqiHGcFP1boH0B1VyDWSB3cd6OZWST_mvuY8Rbax4oOAujDKaRa7xa3TcSau-ZumB6Sime-TYhzK9HqiJqWsTRjVpQpRBtlYQgMf0XTwDEbkeQWVotPsrGbEoaFVts-EdTr9EjPjM7F6PoBNE5LFADK1LZa28lmSDy3vCvSUCJK2fvYWtGLjszMhn4AXIq0Oux6rLYsSKjNgw"/>
+</div>
+<div>
+<h4 class="font-bold text-sm text-rose-900">Magnesium-rich Foods</h4>
+<p class="text-xs text-rose-400 mt-1 leading-relaxed">Essential for preventing cramps and boosting mood.</p>
+</div>
+</div>
+</div>
+<div class="group bg-white p-4 rounded-2xl border border-white hover:border-primary-medium transition-all cursor-pointer shadow-sm">
+<div class="flex gap-4">
+<div class="w-16 h-16 rounded-xl bg-primary-light overflow-hidden shrink-0">
+<img alt="Yoga pose" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBozmLoPj6vd5v-6UcKsAZN4S4Ydd6rsSL0UrfjHhrRdZGapqOQPOinGNCIrdG5kUUzl9faJbALcplDVwTCo3KRs9dg1OMH0tfbsi3RAArTcI-bVKBnpuwp6RizzY2HSwX386FztJe4PUn41elXt1cbkn86PNh_EARzLWq8ZSwJS73BvraDwD71n3Fs_DMmq9KHA506Pk17ljnIAlLaXzpBuQ2luyXOGM5QTJa-BN-yq9a4zeoAFFZLcjwn8K5mjtAJBmKojOxvcBo"/>
+</div>
+<div>
+<h4 class="font-bold text-sm text-rose-900">Gentle Vinyasa</h4>
+<p class="text-xs text-rose-400 mt-1 leading-relaxed">Flow through Day 12 with rhythmic movements.</p>
+</div>
+</div>
+</div>
+<div class="group bg-white p-4 rounded-2xl border border-white hover:border-primary-medium transition-all cursor-pointer shadow-sm">
+<div class="flex gap-4">
+<div class="w-16 h-16 rounded-xl bg-primary-light overflow-hidden shrink-0">
+<img alt="Herbal tea" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYRwmi7CZYSVaMgoML0joqH6U1qZx46dMDCEHmz9Fc-vadz5QJYJDcqFqAAExaiqiNtqAqFd52_Des8nCJUPdA6zM-q6Fc1TiQvFk8TvKS5FrxN8dmyiqSzHlbwTguQ2npqfrMzOLINEFtRjg1t_dU_YEmfubh0Tvz6XWrgPTO_w55CmceCnpNYf-zH8Pn8FJfAVHaQutgeY4SjBOAcT7_rjf9hY8ckrrrL7bUhYjzNJHLoJu1F9k043eIFptIx8aMCMSdHHvei4k"/>
+</div>
+<div>
+<h4 class="font-bold text-sm text-rose-900">Raspberry Leaf Tea</h4>
+<p class="text-xs text-rose-400 mt-1 leading-relaxed">Tones the uterus and prepares for the next phase.</p>
+</div>
+</div>
+</div>
+</div>
+<button class="w-full mt-6 py-3 text-primary font-bold text-xs bg-white/60 rounded-xl hover:bg-white transition-colors border border-primary-medium/30">Explore Full Library</button>
+</div>
+<div class="bg-gradient-to-br from-primary to-rose-400 p-6 rounded-3xl text-white relative overflow-hidden shadow-xl shadow-rose-200">
+<div class="relative z-10">
+<span class="inline-block px-2.5 py-1 bg-white/20 backdrop-blur-md rounded-lg text-[10px] font-bold uppercase tracking-wider mb-4 border border-white/20">Community Choice</span>
+<h3 class="font-bold text-xl leading-tight">Join the "Cycle Syncing" Workshop</h3>
+<p class="text-sm text-white/90 mt-2 font-medium">Learn to align your lifestyle with your natural rhythm.</p>
+<div class="flex items-center mt-6 gap-3">
+<div class="flex -space-x-3">
+<img alt="User 1" class="w-9 h-9 rounded-full border-2 border-primary" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYj-imJwDvA1glGdW6wPPhMsxFCbBPU-47OQZo1TpjyEX3n2JCsuehm_Zy4bNDik8iA9W-PFWmzxPAl-YppjZLBqJTYeG1QPssLBtmNpiUhhdbtjbnF-EJcqaq4vTHMiJEssGXrbY2XcO3z6iL6vpvADPrlz1TYtpKSPLpvycPkR1v7PoGT-qtBWXquIxt1yYdOHFO3UOY3SkamkAV9rt4U9QQ1QfFlLe8cTa8jQ3N9YJcGtZOn7GV7zfIcZ0DLA0DcS-OYhpnLn4"/>
+<img alt="User 2" class="w-9 h-9 rounded-full border-2 border-primary" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPK21IobUSQiGePDTHf8KMMrEvgxuSa72lZlhvB8gGkO_6SUbth4Bk4tyxCx07R1OTfdv-YFe-A_QtJv0WyE6EK4sAIZ4h5vVgQDD8Qylq625SxYh-oi9wwVulkYMfAjXJ7evryu4X3BtBO2Msp_WeOSgLXBhhSb3vWghzj7c0j63F-s3rKX7NqTOZixBqoeK833qaBmZpZHeUWsnxgRUExk1ICIjRsFzeL_jyH8xzYgdSTrTX0RRB5CWCW4Hql9y6AMe7dL_nrQY"/>
+<div class="w-9 h-9 rounded-full border-2 border-primary bg-rose-300 flex items-center justify-center text-[10px] font-bold">42+</div>
+</div>
+<span class="text-xs font-bold text-white/80">Joined the circle</span>
+</div>
+</div>
+<span class="material-symbols-outlined absolute -bottom-6 -right-6 text-[10rem] opacity-10 rotate-12">favorite</span>
+</div>
+</aside>
+</main>
+<footer class="border-t border-primary-medium/30 bg-white p-8 mt-auto">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-2xl active-icon">potted_plant</span>
+<span class="font-extrabold text-rose-900 tracking-tight text-lg">Bloom</span>
+</div>
+<div class="flex gap-10">
+<a class="text-sm font-bold text-rose-400 hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-sm font-bold text-rose-400 hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="text-sm font-bold text-rose-400 hover:text-primary transition-colors" href="#">Contact Support</a>
+</div>
+<div class="text-rose-300 text-xs font-bold uppercase tracking-widest">© 2024 Bloom Wellness.</div>
+</div>
+</footer>
+</div>
+
+</body></html>
